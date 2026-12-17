@@ -1,0 +1,22 @@
+{
+    "name": "Vikram Singh",
+    "name_reasoning": "The resume explicitly states 'Full Name: Vikram Singh'.",
+    "email": "vikram.singh@example.com",
+    "email_reasoning": "The resume explicitly lists 'Email: vikram.singh@example.com'.",
+    "phone": "+91 9811111111",
+    "phone_reasoning": "The resume explicitly lists 'Phone: +91 9811111111'.",
+    "current_location": "Gurugram, Haryana",
+    "current_location_reasoning": "The resume explicitly states 'Location: Gurugram, Haryana'.",
+    "total_experience": 9.0,
+    "total_experience_reasoning": "The professional summary explicitly says 'total experience as: 9 years'.",
+    "releant_experience": 9.0,
+    "relevant_experience_reasoning": "The experience is in mechanical engineering/design roles (Engineering Lead, Senior Design Engineer, Design Engineer) related to technical engineering work, covering the full 9 years stated in the resume.",
+    "current_job_title": "Engineering Lead",
+    "current_job_title_reasoning": "The resume says 'Current or most recent role: Engineering Lead at Torque Mobility' and repeats 'Job Title: Engineering Lead'.",
+    "current_company": "Torque Mobility",
+    "current_company_reasoning": "The resume states 'Current or most recent role: Engineering Lead at Torque Mobility' and 'Organization: Torque Mobility'.",
+    "highest_education": "Master's Degree",
+    "highest_education_reasoning": "The education section lists 'M.Tech in Mechanical Engineering' and also a B.Tech. The highest level is Master's Degree.",
+    "notice_period": 45,
+    "notice_period_reasoning": "The additional employment information says 'Can join within 45 days', which indicates a 45-day notice period."
+}

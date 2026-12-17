@@ -1,0 +1,22 @@
+{
+    "name": "Aarav Mehta",
+    "name_reasoning": "The resume explicitly states \"Full Name: Aarav Mehta\".",
+    "email": "aarav.mehta@example.com",
+    "email_reasoning": "The resume explicitly lists \"Email: aarav.mehta@example.com\".",
+    "phone": "+91 9876501001",
+    "phone_reasoning": "The resume explicitly lists \"Phone: +91 9876501001\".",
+    "current_location": "Pune, Maharashtra",
+    "current_location_reasoning": "The resume explicitly lists \"Location: Pune, Maharashtra\".",
+    "total_experience": 5.5,
+    "total_experience_reasoning": "The professional summary states total experience as 5.5 years. Employment dates also support about 5.5 years from July 2020 to present, but the resume directly provides 5.5 years.",
+    "releant_experience": 5.5,
+    "relevant_experience_reasoning": "The experience described is entirely in technical roles: Generative AI Engineer and Python Developer, with work on FastAPI, retrieval-augmented generation, REST APIs, and backend services. The resume does not provide any non-technical experience, so the relevant experience is taken as 5.5 years.",
+    "current_job_title": "Generative AI Engineer",
+    "current_job_title_reasoning": "The resume states the current or most recent role is \"Generative AI Engineer at NovaAI Technologies\" and the current employment section confirms this title.",
+    "current_company": "NovaAI Technologies",
+    "current_company_reasoning": "The resume states \"Generative AI Engineer at NovaAI Technologies\" and \"Organization: NovaAI Technologies\" under current/most recent employment.",
+    "highest_education": "Master's Degree",
+    "highest_education_reasoning": "The education section lists \"M.Tech in Computer Science\" and \"B.Tech in Information Technology\". M.Tech is a master's level degree, so the highest education is Master's Degree.",
+    "notice_period": 60,
+    "notice_period_reasoning": "Under additional employment information, the resume states \"notice period 60 days.\""
+}

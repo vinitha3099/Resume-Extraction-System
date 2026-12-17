@@ -1,0 +1,22 @@
+{
+    "name": "Miguel D'Souza",
+    "name_reasoning": "The resume states: \"Full Name: Miguel D'Souza\".",
+    "email": "miguel.dsouza@example.com",
+    "email_reasoning": "The resume lists: \"Email: miguel.dsouza@example.com\".",
+    "phone": "+91 9845005005",
+    "phone_reasoning": "The resume lists: \"Phone: +91 9845005005\".",
+    "current_location": "Bengaluru, Karnataka",
+    "current_location_reasoning": "The resume lists: \"Location: Bengaluru, Karnataka\".",
+    "total_experience": 8.0,
+    "total_experience_reasoning": "The resume explicitly states in the Professional Summary: \"total experience as: 8 years.\"",
+    "releant_experience": 8.0,
+    "relevant_experience_reasoning": "The experience described is in platform engineering, DevOps, cloud engineering, Kubernetes, infrastructure automation, and related technical work, which are relevant technical fields. The resume states total experience as 8 years, and all listed roles are technical.",
+    "current_job_title": "Lead Platform Engineer",
+    "current_job_title_reasoning": "The resume states: \"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\" and also under Current / Most Recent Employment: \"Job Title: Lead Platform Engineer\".",
+    "current_company": "Northstar Digital",
+    "current_company_reasoning": "The resume states: \"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\" and under Current / Most Recent Employment: \"Organization: Northstar Digital\".",
+    "highest_education": "Master's Degree",
+    "highest_education_reasoning": "The education section states: \"Master of Computer Applications, Christ University, 2017,\" which is a master's level qualification.",
+    "notice_period": 0,
+    "notice_period_reasoning": "The resume explicitly says: \"Notice period not stated.\" Since no notice period is provided, it is set to 0 and marked unavailable in reasoning."
+}

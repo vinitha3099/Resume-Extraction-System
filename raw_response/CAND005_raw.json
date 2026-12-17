@@ -1,0 +1,61 @@
+{
+    "id": "chatcmpl-EijEtbCDPgRMrs6R7SLrd8WX1VQzw",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "{\"name\":\"Miguel D'Souza\",\"name_reasoning\":\"The resume states: \\\"Full Name: Miguel D'Souza\\\".\",\"email\":\"miguel.dsouza@example.com\",\"email_reasoning\":\"The resume lists: \\\"Email: miguel.dsouza@example.com\\\".\",\"phone\":\"+91 9845005005\",\"phone_reasoning\":\"The resume lists: \\\"Phone: +91 9845005005\\\".\",\"current_location\":\"Bengaluru, Karnataka\",\"current_location_reasoning\":\"The resume lists: \\\"Location: Bengaluru, Karnataka\\\".\",\"total_experience\":8.0,\"total_experience_reasoning\":\"The resume explicitly states in the Professional Summary: \\\"total experience as: 8 years.\\\"\",\"releant_experience\":8.0,\"relevant_experience_reasoning\":\"The experience described is in platform engineering, DevOps, cloud engineering, Kubernetes, infrastructure automation, and related technical work, which are relevant technical fields. The resume states total experience as 8 years, and all listed roles are technical.\",\"current_job_title\":\"Lead Platform Engineer\",\"current_job_title_reasoning\":\"The resume states: \\\"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\\\" and also under Current / Most Recent Employment: \\\"Job Title: Lead Platform Engineer\\\".\",\"current_company\":\"Northstar Digital\",\"current_company_reasoning\":\"The resume states: \\\"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\\\" and under Current / Most Recent Employment: \\\"Organization: Northstar Digital\\\".\",\"highest_education\":\"Master's Degree\",\"highest_education_reasoning\":\"The education section states: \\\"Master of Computer Applications, Christ University, 2017,\\\" which is a master's level qualification.\",\"notice_period\":0,\"notice_period_reasoning\":\"The resume explicitly says: \\\"Notice period not stated.\\\" Since no notice period is provided, it is set to 0 and marked unavailable in reasoning.\"}",
+                "refusal": null,
+                "role": "assistant",
+                "annotations": [],
+                "audio": null,
+                "function_call": null,
+                "tool_calls": null,
+                "parsed": {
+                    "name": "Miguel D'Souza",
+                    "name_reasoning": "The resume states: \"Full Name: Miguel D'Souza\".",
+                    "email": "miguel.dsouza@example.com",
+                    "email_reasoning": "The resume lists: \"Email: miguel.dsouza@example.com\".",
+                    "phone": "+91 9845005005",
+                    "phone_reasoning": "The resume lists: \"Phone: +91 9845005005\".",
+                    "current_location": "Bengaluru, Karnataka",
+                    "current_location_reasoning": "The resume lists: \"Location: Bengaluru, Karnataka\".",
+                    "total_experience": 8.0,
+                    "total_experience_reasoning": "The resume explicitly states in the Professional Summary: \"total experience as: 8 years.\"",
+                    "releant_experience": 8.0,
+                    "relevant_experience_reasoning": "The experience described is in platform engineering, DevOps, cloud engineering, Kubernetes, infrastructure automation, and related technical work, which are relevant technical fields. The resume states total experience as 8 years, and all listed roles are technical.",
+                    "current_job_title": "Lead Platform Engineer",
+                    "current_job_title_reasoning": "The resume states: \"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\" and also under Current / Most Recent Employment: \"Job Title: Lead Platform Engineer\".",
+                    "current_company": "Northstar Digital",
+                    "current_company_reasoning": "The resume states: \"Current or most recent role: Lead Platform Engineer at Northstar Digital (2024 - Present)\" and under Current / Most Recent Employment: \"Organization: Northstar Digital\".",
+                    "highest_education": "Master's Degree",
+                    "highest_education_reasoning": "The education section states: \"Master of Computer Applications, Christ University, 2017,\" which is a master's level qualification.",
+                    "notice_period": 0,
+                    "notice_period_reasoning": "The resume explicitly says: \"Notice period not stated.\" Since no notice period is provided, it is set to 0 and marked unavailable in reasoning."
+                }
+            }
+        }
+    ],
+    "created": 1794329039,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+        "completion_tokens": 409,
+        "prompt_tokens": 1286,
+        "total_tokens": 1695,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+        }
+    }
+}

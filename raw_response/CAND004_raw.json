@@ -1,0 +1,61 @@
+{
+    "id": "chatcmpl-EijEppXrJspSZEQbJRBYtufM3fO5O",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "{\"name\":\"Sana Khan\",\"name_reasoning\":\"The resume states \\\"Full Name: Sana Khan\\\" under Personal Details.\",\"email\":\"sana.khan@example.com\",\"email_reasoning\":\"The resume states \\\"Email: sana.khan@example.com\\\" under Personal Details.\",\"phone\":\"+91 9822204004\",\"phone_reasoning\":\"The resume states \\\"Phone: +91 9822204004\\\" under Personal Details.\",\"current_location\":\"Lucknow, Uttar Pradesh\",\"current_location_reasoning\":\"The resume states \\\"Location: Lucknow, Uttar Pradesh\\\" under Personal Details.\",\"total_experience\":2,\"total_experience_reasoning\":\"The Professional Summary explicitly says \\\"total experience as: 2 years.\\\"\",\"releant_experience\":2,\"relevant_experience_reasoning\":\"The experience described is in UI Developer and freelance web development, both technical fields related to web development, totaling 2 years as stated in the resume. No separate non-technical experience is listed.\",\"current_job_title\":\"UI Developer\",\"current_job_title_reasoning\":\"The resume states \\\"Current or most recent role: UI Developer at PixelMint Studio (2023 - 2024)\\\" and also lists \\\"Job Title: UI Developer\\\" under Current / Most Recent Employment.\",\"current_company\":\"PixelMint Studio\",\"current_company_reasoning\":\"The resume states \\\"UI Developer at PixelMint Studio (2023 - 2024)\\\" and under Current / Most Recent Employment lists \\\"Organization: PixelMint Studio.\\\"\",\"highest_education\":\"Bachelor's Degree\",\"highest_education_reasoning\":\"The education section lists \\\"Bachelor of Computer Applications, University of Lucknow, 2022,\\\" which is a bachelor's degree.\",\"notice_period\":0,\"notice_period_reasoning\":\"The resume says \\\"Notice period and expected salary not stated.\\\" Since no notice period is provided, it is Not Available; represented here as 0 due to the required integer field.\"}",
+                "refusal": null,
+                "role": "assistant",
+                "annotations": [],
+                "audio": null,
+                "function_call": null,
+                "tool_calls": null,
+                "parsed": {
+                    "name": "Sana Khan",
+                    "name_reasoning": "The resume states \"Full Name: Sana Khan\" under Personal Details.",
+                    "email": "sana.khan@example.com",
+                    "email_reasoning": "The resume states \"Email: sana.khan@example.com\" under Personal Details.",
+                    "phone": "+91 9822204004",
+                    "phone_reasoning": "The resume states \"Phone: +91 9822204004\" under Personal Details.",
+                    "current_location": "Lucknow, Uttar Pradesh",
+                    "current_location_reasoning": "The resume states \"Location: Lucknow, Uttar Pradesh\" under Personal Details.",
+                    "total_experience": 2.0,
+                    "total_experience_reasoning": "The Professional Summary explicitly says \"total experience as: 2 years.\"",
+                    "releant_experience": 2.0,
+                    "relevant_experience_reasoning": "The experience described is in UI Developer and freelance web development, both technical fields related to web development, totaling 2 years as stated in the resume. No separate non-technical experience is listed.",
+                    "current_job_title": "UI Developer",
+                    "current_job_title_reasoning": "The resume states \"Current or most recent role: UI Developer at PixelMint Studio (2023 - 2024)\" and also lists \"Job Title: UI Developer\" under Current / Most Recent Employment.",
+                    "current_company": "PixelMint Studio",
+                    "current_company_reasoning": "The resume states \"UI Developer at PixelMint Studio (2023 - 2024)\" and under Current / Most Recent Employment lists \"Organization: PixelMint Studio.\"",
+                    "highest_education": "Bachelor's Degree",
+                    "highest_education_reasoning": "The education section lists \"Bachelor of Computer Applications, University of Lucknow, 2022,\" which is a bachelor's degree.",
+                    "notice_period": 0,
+                    "notice_period_reasoning": "The resume says \"Notice period and expected salary not stated.\" Since no notice period is provided, it is Not Available; represented here as 0 due to the required integer field."
+                }
+            }
+        }
+    ],
+    "created": 1794329035,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+        "completion_tokens": 391,
+        "prompt_tokens": 1271,
+        "total_tokens": 1662,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+        }
+    }
+}

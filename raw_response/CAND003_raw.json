@@ -1,0 +1,61 @@
+{
+    "id": "chatcmpl-EijEmenIursY6i9luo9NScavPP7Yj",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "{\"name\":\"Rohan Kapoor\",\"name_reasoning\":\"The resume lists \\\"Full Name: Rohan Kapoor\\\" under Personal Details.\",\"email\":\"rohan.kapoor@example.com\",\"email_reasoning\":\"The resume lists \\\"Email: rohan.kapoor@example.com\\\" under Personal Details.\",\"phone\":\"+91 9899903003\",\"phone_reasoning\":\"The resume lists \\\"Phone: +91 9899903003\\\" under Personal Details.\",\"current_location\":\"Jaipur, Rajasthan\",\"current_location_reasoning\":\"The resume lists \\\"Location: Jaipur, Rajasthan\\\" under Personal Details.\",\"total_experience\":6.0,\"total_experience_reasoning\":\"The resume states \\\"more than 6 years\\\" of total experience. Since no exact figure is given, 6.0 is the minimum supported value.\",\"releant_experience\":6.0,\"relevant_experience_reasoning\":\"Most of the described experience is in software development and backend engineering (Java, Spring Boot, microservices, REST APIs, Kafka). The resume states more than 6 years of development experience, so 6.0 is the minimum supported relevant experience.\",\"current_job_title\":\"Senior Software Engineer\",\"current_job_title_reasoning\":\"The resume states current or most recent role: \\\"Senior Software Engineer at OrbitStack\\\" and also lists Job Title: Senior Software Engineer.\",\"current_company\":\"OrbitStack\",\"current_company_reasoning\":\"The resume states current or most recent role: \\\"Senior Software Engineer at OrbitStack\\\" and lists Organization: OrbitStack.\",\"highest_education\":\"Bachelor's Degree\",\"highest_education_reasoning\":\"The education section states \\\"B.E. in Computer Engineering, Rajasthan Technical University, 2019,\\\" which is a bachelor's degree.\",\"notice_period\":90,\"notice_period_reasoning\":\"The resume explicitly states \\\"Notice period 90 days.\\\"\"}",
+                "refusal": null,
+                "role": "assistant",
+                "annotations": [],
+                "audio": null,
+                "function_call": null,
+                "tool_calls": null,
+                "parsed": {
+                    "name": "Rohan Kapoor",
+                    "name_reasoning": "The resume lists \"Full Name: Rohan Kapoor\" under Personal Details.",
+                    "email": "rohan.kapoor@example.com",
+                    "email_reasoning": "The resume lists \"Email: rohan.kapoor@example.com\" under Personal Details.",
+                    "phone": "+91 9899903003",
+                    "phone_reasoning": "The resume lists \"Phone: +91 9899903003\" under Personal Details.",
+                    "current_location": "Jaipur, Rajasthan",
+                    "current_location_reasoning": "The resume lists \"Location: Jaipur, Rajasthan\" under Personal Details.",
+                    "total_experience": 6.0,
+                    "total_experience_reasoning": "The resume states \"more than 6 years\" of total experience. Since no exact figure is given, 6.0 is the minimum supported value.",
+                    "releant_experience": 6.0,
+                    "relevant_experience_reasoning": "Most of the described experience is in software development and backend engineering (Java, Spring Boot, microservices, REST APIs, Kafka). The resume states more than 6 years of development experience, so 6.0 is the minimum supported relevant experience.",
+                    "current_job_title": "Senior Software Engineer",
+                    "current_job_title_reasoning": "The resume states current or most recent role: \"Senior Software Engineer at OrbitStack\" and also lists Job Title: Senior Software Engineer.",
+                    "current_company": "OrbitStack",
+                    "current_company_reasoning": "The resume states current or most recent role: \"Senior Software Engineer at OrbitStack\" and lists Organization: OrbitStack.",
+                    "highest_education": "Bachelor's Degree",
+                    "highest_education_reasoning": "The education section states \"B.E. in Computer Engineering, Rajasthan Technical University, 2019,\" which is a bachelor's degree.",
+                    "notice_period": 90,
+                    "notice_period_reasoning": "The resume explicitly states \"Notice period 90 days.\""
+                }
+            }
+        }
+    ],
+    "created": 1794329032,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+        "completion_tokens": 373,
+        "prompt_tokens": 1274,
+        "total_tokens": 1647,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+        }
+    }
+}

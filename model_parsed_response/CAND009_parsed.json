@@ -1,0 +1,22 @@
+{
+    "name": "Karthik Rao",
+    "name_reasoning": "The resume explicitly states 'Full Name: Karthik Rao'.",
+    "email": "karthik.rao@example.com",
+    "email_reasoning": "The resume explicitly lists 'Email: karthik.rao@example.com'.",
+    "phone": "+91 9900009009",
+    "phone_reasoning": "The resume explicitly lists 'Phone: +91 9900009009'.",
+    "current_location": "Hyderabad, Telangana",
+    "current_location_reasoning": "The resume explicitly lists 'Location: Hyderabad, Telangana'.",
+    "total_experience": 5.0,
+    "total_experience_reasoning": "The resume states 'total experience as: 5+ years' and also says 'more than five years of experience'. Since only an approximate figure is given, 5.0 is extracted with uncertainty noted.",
+    "releant_experience": 5.0,
+    "relevant_experience_reasoning": "The experience described is in data engineering roles involving Spark, Kafka, Airflow, Snowflake, dbt, AWS, ETL, and data quality, which are technical fields. The resume indicates more than five years of experience overall, but does not provide a separate relevant-experience figure, so 5.0 is used as the supported approximation.",
+    "current_job_title": "Data Engineer II",
+    "current_job_title_reasoning": "The resume states 'Current or most recent role: Data Engineer II at Lakehouse Labs (2022 - Present)' and again under Current/Most Recent Employment lists 'Job Title: Data Engineer II'.",
+    "current_company": "Lakehouse Labs",
+    "current_company_reasoning": "The resume states 'Current or most recent role: Data Engineer II at Lakehouse Labs (2022 - Present)' and under Current/Most Recent Employment lists 'Organization: Lakehouse Labs'.",
+    "highest_education": "Bachelor's Degree",
+    "highest_education_reasoning": "The education section states 'B.E. in Electronics and Communication Engineering, Visvesvaraya Technological University, 2018', which is a bachelor's level degree.",
+    "notice_period": 0,
+    "notice_period_reasoning": "The resume explicitly says 'Notice period not specified.' Since no notice period is provided, 0 is used as the default extracted value for missing information."
+}

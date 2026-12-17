@@ -1,0 +1,61 @@
+{
+    "id": "chatcmpl-EijEjku5UQVVWdMZlx2kKDaS8w1m4",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "{\"name\":\"Priya Nair\",\"name_reasoning\":\"The resume states 'Full Name: Priya Nair'.\",\"email\":\"priya.nair@example.com\",\"email_reasoning\":\"The resume states 'Email: priya.nair@example.com'.\",\"phone\":\"+91 9811102002\",\"phone_reasoning\":\"The resume states 'Phone: +91 9811102002'.\",\"current_location\":\"Kochi, Kerala\",\"current_location_reasoning\":\"The resume states 'Location: Kochi, Kerala'.\",\"total_experience\":4.0,\"total_experience_reasoning\":\"The professional summary says 'total experience as: around 4 years.'\",\"releant_experience\":4.0,\"relevant_experience_reasoning\":\"The experience described is in data science/analytics roles and tasks, including a current role as Data Scientist and related analytical work, so the relevant experience is approximately 4 years.\",\"current_job_title\":\"Data Scientist\",\"current_job_title_reasoning\":\"The resume states 'Current or most recent role: Data Scientist at InsightWorks Analytics' and under current employment lists 'Job Title: Data Scientist'.\",\"current_company\":\"InsightWorks Analytics\",\"current_company_reasoning\":\"The resume states 'Current or most recent role: Data Scientist at InsightWorks Analytics' and under employment lists 'Organization: InsightWorks Analytics'.\",\"highest_education\":\"Bachelor's Degree\",\"highest_education_reasoning\":\"The education section includes 'B.Tech in Computer Science, Cochin University of Science and Technology, 2021', which is a bachelor's level degree.\",\"notice_period\":0,\"notice_period_reasoning\":\"The resume explicitly says 'Notice period not mentioned.' So it is not available; represented as 0 days.\"}",
+                "refusal": null,
+                "role": "assistant",
+                "annotations": [],
+                "audio": null,
+                "function_call": null,
+                "tool_calls": null,
+                "parsed": {
+                    "name": "Priya Nair",
+                    "name_reasoning": "The resume states 'Full Name: Priya Nair'.",
+                    "email": "priya.nair@example.com",
+                    "email_reasoning": "The resume states 'Email: priya.nair@example.com'.",
+                    "phone": "+91 9811102002",
+                    "phone_reasoning": "The resume states 'Phone: +91 9811102002'.",
+                    "current_location": "Kochi, Kerala",
+                    "current_location_reasoning": "The resume states 'Location: Kochi, Kerala'.",
+                    "total_experience": 4.0,
+                    "total_experience_reasoning": "The professional summary says 'total experience as: around 4 years.'",
+                    "releant_experience": 4.0,
+                    "relevant_experience_reasoning": "The experience described is in data science/analytics roles and tasks, including a current role as Data Scientist and related analytical work, so the relevant experience is approximately 4 years.",
+                    "current_job_title": "Data Scientist",
+                    "current_job_title_reasoning": "The resume states 'Current or most recent role: Data Scientist at InsightWorks Analytics' and under current employment lists 'Job Title: Data Scientist'.",
+                    "current_company": "InsightWorks Analytics",
+                    "current_company_reasoning": "The resume states 'Current or most recent role: Data Scientist at InsightWorks Analytics' and under employment lists 'Organization: InsightWorks Analytics'.",
+                    "highest_education": "Bachelor's Degree",
+                    "highest_education_reasoning": "The education section includes 'B.Tech in Computer Science, Cochin University of Science and Technology, 2021', which is a bachelor's level degree.",
+                    "notice_period": 0,
+                    "notice_period_reasoning": "The resume explicitly says 'Notice period not mentioned.' So it is not available; represented as 0 days."
+                }
+            }
+        }
+    ],
+    "created": 1794329029,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+        "completion_tokens": 355,
+        "prompt_tokens": 1272,
+        "total_tokens": 1627,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+        }
+    }
+}

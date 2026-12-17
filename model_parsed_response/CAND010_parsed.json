@@ -1,0 +1,22 @@
+{
+    "name": "Ishita Bose",
+    "name_reasoning": "The resume explicitly states \"Full Name: Ishita Bose\" under Personal Details.",
+    "email": "ishita.bose@example.com",
+    "email_reasoning": "The resume explicitly lists \"Email: ishita.bose@example.com\".",
+    "phone": "+91 9831001010",
+    "phone_reasoning": "The resume explicitly lists \"Phone: +91 9831001010\".",
+    "current_location": "Kolkata, West Bengal",
+    "current_location_reasoning": "The resume explicitly lists \"Location: Kolkata, West Bengal\" under Personal Details.",
+    "total_experience": 3.0,
+    "total_experience_reasoning": "The resume states total experience as \"about 3 years\" in the Professional Summary and also says \"about three years of experience\" in the experience section.",
+    "releant_experience": 3.0,
+    "relevant_experience_reasoning": "The described experience is in UX design/research, wireframing, prototyping, usability testing, and related product/design work, which is relevant technical/design experience. The resume indicates about 3 years total experience and no non-relevant experience is shown.",
+    "current_job_title": "UX Designer",
+    "current_job_title_reasoning": "The resume says \"Current or most recent role: UX Designer at CivicDigital\" and under Current / Most Recent Employment it lists Job Title: UX Designer.",
+    "current_company": "CivicDigital",
+    "current_company_reasoning": "The resume explicitly lists \"Organization: CivicDigital\" as the current / most recent employment.",
+    "highest_education": "Bachelor's Degree",
+    "highest_education_reasoning": "The education section states \"Bachelor of Design in Interaction Design\" from National Institute of Design, which is a bachelor's-level degree.",
+    "notice_period": 0,
+    "notice_period_reasoning": "The resume says \"Notice period and expected salary not stated.\" Since no notice period is provided, it is marked as 0 and noted as not available."
+}

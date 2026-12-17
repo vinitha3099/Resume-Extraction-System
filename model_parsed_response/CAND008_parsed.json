@@ -1,0 +1,22 @@
+{
+    "name": "Fatima Sheikh",
+    "name_reasoning": "The resume lists 'Full Name: Fatima Sheikh' under Personal Details.",
+    "email": "fatima.sheikh@example.com",
+    "email_reasoning": "The resume explicitly states 'Email: fatima.sheikh@example.com'.",
+    "phone": "+91 9820098008",
+    "phone_reasoning": "The resume explicitly states 'Phone: +91 9820098008'.",
+    "current_location": "Mumbai, Maharashtra",
+    "current_location_reasoning": "The resume lists 'Location: Mumbai, Maharashtra' under Personal Details.",
+    "total_experience": 5.0,
+    "total_experience_reasoning": "The professional summary states 'total experience as: approximately 5 years.' No other conflicting total experience figure is provided.",
+    "releant_experience": 5.0,
+    "relevant_experience_reasoning": "The experience described is in product management roles (Senior Product Manager at ShopSphere and Product Manager at BrightCart), which are relevant technical/business roles. The resume indicates approximately 5 years total experience, all of which is relevant.",
+    "current_job_title": "Senior Product Manager",
+    "current_job_title_reasoning": "The resume states 'Current or most recent role: Senior Product Manager at ShopSphere (2022 - 2025)' and also lists the current/most recent employment job title as Senior Product Manager.",
+    "current_company": "ShopSphere",
+    "current_company_reasoning": "The resume states 'Current or most recent role: Senior Product Manager at ShopSphere (2022 - 2025)' and under Current / Most Recent Employment lists Organization: ShopSphere.",
+    "highest_education": "Master's Degree",
+    "highest_education_reasoning": "The education section includes 'Post Graduate Diploma in Management, Indian Institute of Management Kozhikode, 2020; B.Com, 2018'. A postgraduate diploma is the highest qualification listed, which is above a bachelor's degree.",
+    "notice_period": 0,
+    "notice_period_reasoning": "The resume says 'Available for opportunities since February 2025' and 'Notice period not applicable or not stated.' Since no explicit notice period is given, it is taken as not available/0."
+}
